@@ -10,10 +10,3 @@ download the installer("node-v12.13.1-x64.msi") from [here](https://nodejs.org/d
 
 ### Install "Anular2 intelliJ plugin" to intelliJ
 
-
-
-
-### Install essential npm
-~~~
-$  npm install jquery --save
-~~~
