@@ -6,10 +6,5 @@ download the installer("node-v12.13.1-x64.msi") from [here](https://nodejs.org/d
 ~~~
   npm install -g @angular/cli@8.3.19
   npm install -g typescript
-~~~
-
-### Install "Anular2 intelliJ plugin" to intelliJ
-
-~~~
   npm install
 ~~~
